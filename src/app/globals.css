@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505;
+  --color-surface: #121212;
+  --color-primary: #7000ff;
+  --color-accent: #f59e0b;
+  --font-sans: 'Inter', sans-serif;
+  
+  --ease-cinematic: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+body {
+  background-color: var(--color-background);
+  color: #ffffff;
+  cursor: none; /* Hiding default cursor for custom one */
+  overflow-x: hidden;
+}
+
+/* Typography Utilities */
+.text-editorial {
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.stroke-text {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+  color: transparent;
+}
