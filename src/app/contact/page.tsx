@@ -13,7 +13,7 @@ export default function Contact() {
       </motion.h1>
       
       <div className="mt-20 flex flex-col items-center">
-        <a href="mailto:erharshvardhanverma@gmail.com" className="text-2xl md:text-5xl font-light hover:text-[#7000ff] transition-colors duration-500 underline underline-offset-10 mb-12">
+        <a href="mailto:erharshvardhan.chess@gmail.com" className="text-2xl md:text-5xl font-light hover:text-[#7000ff] transition-colors duration-500 underline underline-offset-10 mb-12">
           erharshvardhan.chess@gmail.com
         </a>
         
