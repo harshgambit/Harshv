@@ -21,38 +21,38 @@ export default function Chess() {
   ];
 
   return (
-    <main className="min-h-screen pt-40 px-6 lg:px-24 bg-[#080808] text-white">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-20">
+    <main className="min-h-screen bg-[#080808] text-white pt-24 sm:pt-32 lg:pt-40 px-4 sm:px-6 lg:px-24">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-14 lg:gap-20 items-start">
         <motion.div 
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
         >
           <h2 className="text-[#f59e0b] font-mono text-sm tracking-widest mb-6">THE STRATEGIST</h2>
-          <h1 className="text-7xl font-black uppercase leading-tight mb-12">
-            Grandmaster <br/> 
+          <h1 className="text-4xl sm:text-5xl lg:text-7xl font-black uppercase leading-[1.05] sm:leading-tight mb-8 sm:mb-12">
+            Grandmaster <br />
             <span className="text-transparent" style={{ WebkitTextStroke: "1px rgba(255,255,255,0.3)" }}>Thinking</span>
           </h1>
-          <p className="text-xl text-gray-400 leading-relaxed mb-12">
+          <p className="text-base sm:text-lg lg:text-xl text-gray-400 leading-relaxed mb-10 sm:mb-12 max-w-prose">
             My development philosophy is rooted in the 64 squares. 
             <strong> Pattern recognition, calculation, and positional play</strong>—these aren&apos;t just chess terms; they are how I structure algorithms.
           </p>
           
           <div className="space-y-6">
             {/* FIDE Official ID */}
-            <div className="inline-block border border-[#f59e0b]/30 p-8 rounded-lg bg-[#f59e0b]/5 w-full md:w-auto">
+            <div className="inline-block border border-[#f59e0b]/30 p-5 sm:p-6 lg:p-8 rounded-lg bg-[#f59e0b]/5 w-full md:w-auto">
               <p className="text-xs uppercase text-[#f59e0b] mb-2 tracking-widest">FIDE Official ID</p>
-              <p className="text-5xl md:text-6xl font-mono text-white">537048953</p>
+              <p className="text-3xl sm:text-4xl lg:text-6xl font-mono text-white break-all sm:break-normal">537048953</p>
             </div>
 
             {/* Platform Usernames */}
-            <div className="flex flex-wrap gap-4 mt-8">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4 mt-6 sm:mt-8">
               {usernames.map((user) => (
                 <a 
                   key={user.platform}
                   href={user.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-4 bg-white/5 border border-white/10 px-6 py-4 rounded-xl hover:bg-white/10 transition-all group"
+                  className="flex items-center gap-3 sm:gap-4 bg-white/5 border border-white/10 px-4 sm:px-6 py-3 sm:py-4 rounded-xl hover:bg-white/10 transition-all group w-full sm:w-auto"
                 >
                   <div className="text-2xl group-hover:scale-110 transition-transform" style={{ color: user.color }}>
                     {user.icon}
@@ -67,9 +67,9 @@ export default function Chess() {
           </div>
         </motion.div>
 
-        <div className="h-full flex items-center justify-center relative">
-          <div className="w-64 h-64 border-4 border-white/10 rotate-45 relative">
-            <div className="absolute inset-0 bg-[#f59e0b] blur-[80px] opacity-20 animate-pulse"></div>
+        <div className="h-full flex items-center justify-center relative mt-6 md:mt-0">
+          <div className="w-40 h-40 sm:w-56 sm:h-56 lg:w-64 lg:h-64 border-4 border-white/10 rotate-45 relative">
+            <div className="absolute inset-0 bg-[#f59e0b] blur-[60px] sm:blur-[80px] opacity-20 animate-pulse"></div>
             <div className="absolute inset-4 border border-white/20"></div>
           </div>
         </div>
