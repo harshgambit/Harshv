@@ -1,61 +1,160 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,45:111B3D,100:243B78&text=HARSHVARDHAN&fontColor=EAF2FF&fontSize=48&fontAlignY=38&desc=Exploring%20the%20universe%20of%20technology&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Cosmic header"/><a href="https://github.com/harshgambit">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=8AB4FF&center=true&vCenter=true&width=650&lines=Builder+%7C+Founder+%7C+Technology+Explorer;Building+Binary+Battalion;Web+Development+%E2%80%A2+Cloud+%E2%80%A2+Cybersecurity;Learning%2C+building%2C+and+shipping+in+public" alt="Typing introduction"/>
-</a><p>
-  <img src="https://komarev.com/ghpvc/?username=harshgambit&style=for-the-badge&color=243B78&label=PROFILE+VISITORS" alt="Profile views"/>
-  <a href="https://github.com/harshgambit?tab=followers"><img src="https://img.shields.io/github/followers/harshgambit?style=for-the-badge&color=243B78&labelColor=050816&label=FOLLOWERS" alt="GitHub followers"/></a>
-  <a href="https://github.com/harshgambit?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-8AB4FF?style=for-the-badge&labelColor=050816" alt="Explore repositories"/></a>
-</p></div>🌌 Transmission from Earth
-Hey, I'm Harshvardhan — a founder-minded builder exploring how technology can solve real problems.
 
-I'm building and experimenting across web development, cloud technologies, cybersecurity, automation, and AI-powered products. My current mission is to turn ideas into useful products and grow Binary Battalion into a technology brand.
-- 🚀 Building: Binary Battalion — a technology venture
-- 🧭 Exploring: Web engineering, cloud infrastructure, cybersecurity, and AI
-- 🛠️ Approach: Learn by building, test ideas, improve through iteration
-- 🌍 Open to: Interesting projects, collaboration, and open-source learning
-Stay curious. Build boldly. Keep exploring.
+<div align="center">
 
-🪐 Current Orbit
-Mission	What I'm working towards
-Binary Battalion	Building a technology brand around web, cloud, and cybersecurity services
-Product building	Turning practical ideas into usable digital products
-Engineering	Strengthening development, deployment, and problem-solving skills
-Open source	Learning from the community and sharing useful work
-🛰️ Technology Radar
-These are areas I'm exploring and using in projects — not a claim of mastery.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:030712,35:101B3D,70:263B78,100:542B79&text=HARSHVARDHAN&fontColor=EAF2FF&fontSize=48&fontAlignY=36&desc=DEVELOPER%20%E2%80%A2%20FOUNDER%20%E2%80%A2%20CHESS%20PLAYER&descAlignY=58&descSize=15&animation=twinkling" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9CC7FF&center=true&vCenter=true&width=700&lines=Building+ideas+into+technology.;Exploring+Web%2C+Cloud%2C+Cybersecurity+%26+AI.;Thinking+in+systems.+Playing+in+64+squares.;Building+Binary+Battalion." />
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=harshgambit&style=for-the-badge&color=354C91&label=PROFILE+VISITORS"/>
+<a href="https://github.com/harshgambit?tab=followers">
+<img src="https://img.shields.io/github/followers/harshgambit?style=for-the-badge&color=354C91&labelColor=030712"/>
+</a>
+</p>
+
+</div>
+
+---
+
+## 🌌 ABOUT ME
+
+Hey, I'm **Harshvardhan** — a founder-minded developer exploring technology, product development and innovation.
+
+- 🚀 Building [Binary Battalion](https://binarybattalion.vercel.app/)
+- 💻 Exploring Web Development, Cloud, Cybersecurity and AI.
+- ♟️ Chess player on Chess.com and Lichess.
+- 🌍 Interested in technology, business and entrepreneurship.
+- 🔭 Always learning and building something new.
+
+> Think beyond the horizon. Build one move at a time.
+
+---
+
+## 🪐 MY TECHNOLOGY UNIVERSE
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,flutter,git,github,linux,vercel&theme=dark&perline=7" alt="Technology icons"/>
-</p>🚀 Selected Missions
-<div align="center"><a href="https://github.com/harshgambit/Harshgambit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Harshgambit&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8AB4FF&icon_color=8AB4FF" alt="Harshgambit repository"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,flutter,git,github,linux,vercel&theme=dark&perline=7"/>
+</p>
+
+---
+
+## 🚀 MY PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/harshgambit/Harshgambit">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Harshgambit&theme=tokyonight&hide_border=true&bg_color=050816"/>
 </a>
+
 <a href="https://github.com/harshgambit/Metal">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Metal&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8AB4FF&icon_color=8AB4FF" alt="Metal repository"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Metal&theme=tokyonight&hide_border=true&bg_color=050816"/>
 </a>
-<a href="https://github.com/harshgambit/Try">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Try&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8AB4FF&icon_color=8AB4FF" alt="Try repository"/>
+
+</div>
+
+---
+
+## 📡 GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=harshgambit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF&icon_color=9CC7FF"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshgambit&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF"/>
+
+<img src="https://streak-stats.demolab.com?user=harshgambit&theme=tokyonight&hide_border=true&background=050816&ring=9CC7FF&fire=9CC7FF"/>
+
+</div>
+
+---
+
+## 🧊 3D CONTRIBUTION GALAXY
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
+
+</div>
+
+---
+
+# ♟️ CHESS COMMAND CENTER
+
+<div align="center">
+
+### ♔ CHESS.COM
+
+<a href="https://www.chess.com/member/Colharshvardhan">
+
+<img src="https://img.shields.io/badge/CHESS.COM-Colharshvardhan-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
+
 </a>
-<a href="https://github.com/harshgambit/harshvardhan">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=harshvardhan&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8AB4FF&icon_color=8AB4FF" alt="harshvardhan repository"/>
-</a></div>🌠 GitHub Telemetry
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harshgambit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8AB4FF&icon_color=8AB4FF&text_color=C9D7F2&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshgambit&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8AB4FF&text_color=C9D7F2" alt="Most used languages"/>
-</div><div align="center">
-  <img src="https://streak-stats.demolab.com?user=harshgambit&theme=tokyonight&hide_border=true&background=050816&ring=8AB4FF&fire=8AB4FF&currStreakLabel=8AB4FF" alt="GitHub contribution streak"/>
-</div>🧊 3D Contribution Universe
-Your contribution history, rendered as a 3D landscape. The GitHub Actions workflow in this repository generates and refreshes this graphic automatically.
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph — generated by GitHub Actions"/>
-</div>🌍 Find Me Across the Internet
-<div align="center"><a href="https://github.com/harshgambit"><img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://binarybattalion.vercel.app/"><img src="https://img.shields.io/badge/Binary_Battalion-243B78?style=for-the-badge&logo=vercel&logoColor=white" alt="Binary Battalion"/></a>
-</div><div align="center">✨ Thanks for visiting my corner of the universe.
-Every great mission starts with curiosity.
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:243B78,55:111B3D,100:050816" width="100%" alt="Cosmic footer"/></div>
 
-    To pick up a draggable item, press the space bar.
-    While dragging, use the arrow keys to move the item.
-    Press space again to drop the item in its new position, or press escape to cancel.
-  
+<a href="https://www.chess.com/member/Colharshvardhan">
+<img src="https://www.chess.com/emboard?id=Colharshvardhan" width="300" alt="Chess.com profile"/>
+</a>
 
-{"auth":{"sessionRefreshOrigin":"https://chatgpt.com","connectionType":2,"provider":"openai","auth0ClientId":"TdJIcbe16WoTHtN95nyywh5E4yOo6ItG","federatedLogoutUrl":"https://auth.openai.com/api/accounts/logout?client_id=app_X8zY6vW2pQ9tR3dE7nK1jL5gH","loginWebUrl":"https://auth.openai.com","reauthenticationParams":{"reauth":"password","max_age":"0","connection":"google-oauth2","login_hint":"erharshvardhanverma@gmail.com"},"smsMfaRegions":{"sms":[],"whatsapp":[]}},"shouldDeepLinkAndroidHomepageToNativeApp":false,"authHomepageAppUpsellAdmission":{"userId":"user-q7XbOaC4jXv5rhxFFbNptE66","accountId":"d509637b-5e52-4e89-87a9-2c15c53eb8b0"},"shouldDeepLinkHomepageToNativeApp":false,"sessionCookieContext":{"epoch":"1b90a1cf-58d3-4b83-86f7-041e73c54dd8","account":"personal"},"sidetronMergedWebEnabled":false,"appServerBackendEnabled":true,"portalPreviewEnabled":false,"universeJobsEnabled":false,"libraryRegistrationCountryAllowedAccountId":"d509637b-5e52-4e89-87a9-2c15c53eb8b0","employeeFrontendSwitcherEnabled":false,"isSearchEvals":false,"deploymentTrack":"stable","isRoutingExperimentParticipant":false,"secFetchSite":"same-origin","statsigPayloadEncoding":"columns-v1","locale":"en-US","clientCountryGroup":"international","statsigPayload":"[\"statsig-columns-v1\",{\"time\":1796387704996,\"has_updates\":true,\"hash_used\":\"djb2\",\"user\":{\"userID\":\"user-q7XbOaC4jXv5rhxFFbNptE66\",\"customIDs\":{\"stableID\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\",\"DeviceId\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\",\"WebAnonymousCookieID\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\",\"source_surface_stable_id\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\",\"account_id\":\"d509637b-5e52-4e89-87a9-2c15c53eb8b0\",\"ads_segment_id\":\"1917\"},\"email\":\"erharshvardhanverma@gmail.com\",\"ip\":\"103.247.7.135\",\"userAgent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\",\"country\":\"IN\",\"locale\":\"en-US\",\"appVersion\":\"26.1203.91554\",\"custom\":{\"account_user_id\":\"user-q7XbOaC4jXv5rhxFFbNptE66\",\"ads_segment_id\":1917,\"account_creation_time\":1771503570.663,\"user_created_at\":1757362087,\"user_agent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\",\"account_id\":\"d509637b-5e52-4e89-87a9-2c15c53eb8b0\",\"region_code\":\"MH\",\"days_since_user_creation\":451,\"is_test_user\":false,\"codex_build_flavor\":\"prod\",\"is_fedramp_compliant_workspace\":false,\"data_residency\":\"no_constraint\",\"is_openai_internal\":false,\"desktop_app_beta_enabled\":false,\"region\":\"Maharashtra\",\"seconds_since_user_creation\":39025674,\"systemName\":\"web\",\"brand_name\":\"codex\",\"compute_residency\":\"no_constraint\",\"client_type\":\"web\",\"codex_window_type\":\"browser\",\"auth_status\":\"logged_in\",\"is_paid\":false,\"auth_method\":\"chatgpt\",\"plan_type\":\"free\"},\"statsigEnvironment\":{\"tier\":\"production\"}},\"sdkInfo\":{\"sdkVersion\":\"0.43.0\",\"sessionId\":\"f33d5a60-3e79-483d-b176-e6cf9e7e98f1\",\"sdkType\":\"statsig-server-core-node\"},\"sdkParams\":{},\"sdk_configs\":{\"live_values_auto_refresh_interval_seconds\":600},\"evaluated_keys\":{\"userID\":\"user-q7XbOaC4jXv5rhxFFbNptE66\",\"customIDs\":{\"ads_segment_id\":\"1917\",\"stableID\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\",\"account_id\":\"d509637b-5e52-4e89-87a9-2c15c53eb8b0\",\"source_surface_stable_id\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\",\"DeviceId\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\",\"WebAnonymousCookieID\":\"e3392f59-0495-46bc-baab-dd0b798eb61c\"}},\"param_stores\":{},\"can_record_session\":true,\"session_recording_rate\":1,\"recording_blocked\":false,\"session_recording_privacy_settings\":{\"privacy_mode\":\"min\"}},[[1,[\"id_type\",\"rule_id\",\"secondary_exposures\",\"version\",\"value\"],[\"505458\",\"1598376\",\"3672665\",\"13323501\",\"15851580\",\"18916273\",\"24202790\",\"25417489\",\"29133034\",\"32675761\",\"60299493\",\"68070635\",\"81958737\",\"83124641\",\"87235139\",\"88729972\",\"89600278\",\"90574194\",\"93596649\",\"98247842\",\"105093358\",\"107283796\",\"107292338\",\"108590566\",\"110872417\",\"116101250\",\"118727518\",\"121139986\",\"129475057\",\"138621433\",\"140487509\",\"153025793\",\"156774412\",\"159431054\",\"183193904\",\"183402703\",\"183803860\",\"185496087\",\"188145323\",\"199045523\",\"200791420\",\"200883286\",\"211633940\",\"212148963\",\"217963745\",\"218512289\",\"219401130\",\"224248639\",\"228020933\",\"241701189\",\"242176852\",\"256025591\",\"260370037\",\"262557526\",\"270898603\",\"278031873\",\"279671486\",\"283315982\",\"294783852\",\"301862502\",\"302907618\",\"303843376\",\"306431988\",\"308137029\",\"324493575\",\"335596214\",\"335863075\",\"336805716\",\"337408568\",\"340705438\",\"356497865\",\"360649634\",\"363863896\",\"367030274\",\"375130565\",\"383874044\",\"387862815\",\"392607222\",\"403472035\",\"408981619\",\"410065390\",\"410262010\",\"419294242\",\"421173867\",\"423161634\",\"428408323\",\"434870280\",\"436503251\",\"443727182\",\"444626067\",\"451195040\",\"451743518\",\"459748632\",\"463790362\",\"464214881\",\"474519483\",\"476199071\",\"479474474\",\"480201556\",\"481631743\",\"489096038\",\"491279851\",\"494797613\",\"498080874\",\"499051678\",\"500337272\",\"500797759\",\"507055138\",\"510816968\",\"512083054\",\"512958958\",\"515412992\",\"516367657\",\"518357358\",\"521049492\",\"523386142\",\"534586353\",\"536305374\",\"544772515\",\"545343078\",\"548063743\",\"553358387\",\"553767319\",\"555695005\",\"556188542\",\"559557081\",\"569712535\",\"570433461\",\"573202630\",\"579168209\",\"586515394\",\"587709618\",\"597299768\",\"599590355\",\"601146026\",\"603443661\",\"603625250\",\"604803002\",\"608627385\",\"616577762\",\"618349193\",\"618904801\",\"620613358\",\"621155193\",\"623263923\",\"629368629\",\"637432221\",\"650105019\",\"651597080\",\"654243028\",\"655645641\",\"661154658\",\"665873859\",\"666879509\",\"675831937\",\"684824188\",\"684923441\",\"695603346\",\"699583893\",\"701328431\",\"703400933\",\"717035860\",\"727717410\",\"733188158\",\"734004998\",\"735391738\",\"751400112\",\"761588120\",\"762338578\",\"765410072\",\"767455704\",\"770071981\",\"770526561\",\"773593381\",\"775990392\",\"781443859\",\"782250190\",\"782640499\",\"786954243\",\"798638120\",\"798686840\",\"799418491\",\"800601524\",\"800714400\",\"803193619\",\"805359895\",\"820196652\",\"821992342\",\"830727754\",\"833977819\",\"837173577\",\"839469903\",\"844772122\",\"849112334\",\"852420526\",\"853110088\",\"858038282\",\"860087795\",\"872987069\",\"876710843\",\"876981033\",\"880143584\",\"881731870\",\"887427971\",\"889208228\",\"890187595\",\"903363482\",\"903669177\",\"906678494\",\"916234076\",\"936381631\",\"940478851\",\"945357466\",\"953627005\",\"970190263\",\"971852422\",\"972228833\",\"972953241\",\"982867728\",\"983842163\",\"994921855\",\"995932888\",\"997054239\",\"998088620\",\"1000203904\",\"1003423300\",\"1003730923\",\"1008193688\",\"1009060764\",\"1010509169\",\"1012518103\",\"1013235914\",\"1014047933\",\"1015599855\",\"1030320936\",\"1031459444\",\"1032827878\",\"1038217019\",\"1042620455\",\"1052186321\",\"1052896056\",\"1062673654\",\"1064857188\",\"1067844571\",\"1074843579\",\"1079089693\",\"1088360667\",\"1091136261\",\"1099470366\",\"1103381796\",\"1108333959\",\"1115442235\",\"1118223457\",\"1126370259\",\"1128216303\",\"1128676881\",\"1129613321\",\"1138821566\",\"1148679617\",\"1149316775\",\"1153277950\",\"1155650905\",\"1156958996\",\"1159770884\",\"1160739204\",\"1162718520\",\"1168186395\",\"1174206456\",\"1180331538\",\"1186680773\",\"1189013788\",\"1199393483\",\"1205965498\",\"1219091327\",\"1225332882\",\"1227055888\",\"1227478721\",\"1233679297\",\"1238508893\",\"1240546744\",\"1241844879\",\"1244621283\",\"1246162292\",\"1246845789\",\"1248574746\",\"1250100759\",\"1251456135\",\"1251456837\",\"1255079414\",\"1256703444\",\"1258561229\",\"1258713729\",\"1259783540\",\"1261540377\",\"1269116100\",\"1278475215\",\"1284060895\",\"1288674243\",\"1290093942\",\"1292007209\",\"1292874287\",\"1304276663\",\"1306711555\",\"1308289094\",\"1308728241\",\"1315865107\",\"1319070935\",\"1319924914\",\"1326334369\",\"1327697786\",\"1328034729\",\"1329052020\",\"1332096247\",\"1342944728\",\"1345315803\",\"1345687949\",\"1348177552\",\"1352427788\",\"1355972088\",\"1357702419\",\"1358941176\",\"1362445632\",\"1373825359\",\"1383361741\",\"1394080568\",\"1398371767\",\"1400990654\",\"1402366779\",\"1404133331\",\"1404955983\",\"1405076622\",\"1410972922\",\"1420162012\",\"1423111652\",\"1425956883\",\"1427398073\",\"1431301099\",\"1439503871\",\"1442582935\",\"1442645551\",\"1449919238\",\"1450219610\",\"1450837220\",\"1451150366\",\"1453178174\",\"1463309241\",\"1463591723\",\"1466237283\",\"1468404277\",\"1482884768\",\"1484682150\",\"1485025891\",\"1490494395\",\"1492523517\",\"1494821149\",\"1495249643\",\"1495408122\",\"1498338261\",\"1498636858\",\"1506311413\",\"1506768434\",\"1509044249\",\"1510511039\",\"1516934498\",\"1529211821\",\"1529702798\",\"1532097315\",\"1532120159\",\"1538937767\",\"1542198993\",\"1550036802\",\"1553649031\",\"1557113222\",\"1560085069\",\"1563528006\",\"1563544563\",\"1569687019\",\"1570710371\",\"1574266158\",\"1574643701\",\"1579719221\",\"1588629910\",\"1592003300\",\"1594900112\",\"1606450325\",\"1607004611\",\"1613860123\",\"1615536597\",\"1623794951\",\"1625797156\",\"1627064618\",\"1627635449\",\"1636133258\",\"1639821169\",\"1640203876\",\"1645387566\",\"1647363619\",\"1648218085\",\"1655510532\",\"1661721647\",\"1663164947\",\"1663645109\",\"1664214667\",\"1665452992\",\"1675852838\",\"1683748929\",\"1689820618\",\"1690660828\",\"1691129838\",\"1693082043\",\"1696552190\",\"1697652030\",\"1701883778\",\"1709920343\",\"1711474471\",\"1721923866\",\"1726000285\",\"1727207425\",\"1730372874\",\"1739762705\",\"1744117257\",\"1746719552\",\"1748121887\",\"1753656205\",\"1760150231\",\"1765339934\",\"1765576907\",\"1775679520\",\"1781180744\",\"1782536112\",\"1786883712\",\"1792453994\",\"1793241212\",\"1799487541\",\"1800847952\",\"1803173780\",\"1804419053\",\"1806069734\",\"1811798529\",\"1825130190\",\"1826263232\",\"1827894753\",\"1829042916\",\"1831863720\",\"1831960162\",\"1833686164\",\"1835187668\",\"1841893773\",\"1843386660\",\"1843836837\",\"1848317837\",\"1848464485\",\"1850361504\",\"1852494032\",\"1855826876\",\"1859936703\",\"1862054621\",\"1862901060\",\"1864538856\",\"1868494721\",\"1878141435\",\"1881408629\",\"1886246115\",\"1892382740\",\"1895540620\",\"1911760873\",\"1927751401\",\"1929707103\",\"1932174607\",\"1935276618\",\"1937177189\",\"1937538638\",\"1939400492\",\"1946731762\",\"1950211113\",\"1950533395\",\"1957563541\",\"1960950464\",\"1961970013\",\"1964336230\",\"1968468115\",\"1970737597\",\"1973839244\",\"1985151584\",\"1987313769\",\"1987354289\",\"1991253855\",\"2002769348\",\"2006373213\",\"2008787352\",\"2014003094\",\"2014144742\",\"2015171115\",\"2021736494\",\"2031251742\",\"2031707412\",\"2034334892\",\"2036057545\",\"2039979220\",\"2042715633\",\"2047561757\",\"2055603567\",\"2056428529\",\"2060455659\",\"2063911380\",\"2065253865\",\"2071359593\",\"2072018207\",\"2073431215\",\"2074528425\",\"2074582776\",\"2075425405\",\"2076710925\",\"2092319279\",\"2097979993\",\"2099503913\",\"2104211191\",\"2105698408\",\"2106641128\",\"2107644292\",\"2108304519\",\"2115870492\",\"2120612410\",\"2124127696\",\"2128871722\",\"2138668950\",\"2142835424\",\"2148883851\",\"2151067420\",\"2154165938\",\"2155714554\",\"2156661915\",\"2156789024\",\"2160578039\",\"2161842285\",\"2163293173\",\"2165231251\",\"2171042036\",\"2171170889\",\"2173021814\",\"2176376116\",\"2182392068\",\"2186196265\",\"2194711480\",\"2196156952\",\"2199204045\",\"2199970159\",\"2200939124\",\"2208356192\",\"2212053825\",\"2221440816\",\"2228930406\",\"2238071649\",\"2244853012\",\"2247892263\",\"2248001130\",\"2251451093\",\"2256010998\",\"2259660874\",\"2274846837\",\"2277470408\",\"2283424438\",\"2284336140\",\"2289608833\",\"2296472986\",\"2301084207\",\"2302103994\",\"2302645459\",\"2303743841\",\"2303959726\",\"2325605103\",\"2333235660\",\"2334492480\",\"2337129610\",\"2337831332\",\"2338166187\",\"2357954336\",\"2369306882\",\"2369709783\",\"2373428540\",\"2374971710\",\"2380644311\",\"2385274044\",\"2388395681\",\"2399316437\",\"2401070674\",\"2402779155\",\"2412056911\",\"2412778180\",\"2419050919\",\"2423536643\",\"2425897452\",\"2426493371\",\"2437304967\",\"2438148931\",\"2439087033\",\"2439995460\",\"2441854383\",\"2444205802\",\"2449535719\",\"2451122958\",\"2457057938\",\"2457328746\",\"2460218704\",\"2461492349\",\"2465577016\",\"2468797591\",\"2469870962\",\"2473260770\",\"2477634511\",\"2479867784\",\"2484414311\",\"2487863402\",\"2488315628\",\"2489908722\",\"2496729599\",\"2498895213\",\"2502338577\",\"2502526155\",\"2502927686\",\"2508143457\",\"2515239199\",\"2518468940\",\"2521882900\",\"2523809281\",\"2533914996\",\"2537605702\",\"2538587732\",\"2539276952\",\"2546594521\",\"2557402751\",\"2557480670\",\"2559334775\",\"2561885426\",\"2564714089\",\"2587870660\",\"2587877334\",\"2599758586\",\"2608972388\",\"2610731987\",\"2612111346\",\"2619453336\",\"2620175081\",\"2621756053\",\"2628063975\",\"2631421850\",\"2635985366\",\"2637551405\",\"2640142438\",\"2653599419\",\"2666007232\",\"2668285766\",\"2670279775\",\"2673474834\",\"2693425259\",\"2699113520\",\"2699541442\",\"2700319491\",\"2701558826\",\"2701734443\",\"2707717541\",\"2711242789\",\"2715062931\",\"2716206584\",\"2717023667\",\"2718448475\",\"2720466079\",\"2720711749\",\"2726095122\",\"2727720686\",\"2727888450\",\"2731805027\",\"2733752831\",\"2734851136\",\"2736341695\",\"2742485841\",\"2744470156\",\"2744572089\",\"2751897938\",\"2756547663\",\"2759513070\",\"2761268526\",\"2767344663\",\"2777527054\",\"2778625748\",\"2785238453\",\"2791276931\",\"2794040019\",\"2797990056\",\"2798301859\",\"2815533291\",\"2821958399\",\"2826489636\",\"2830112640\",\"2832056708\",\"2838653852\",\"2841378396\",\"2849306825\",\"2852643988\",\"2860872286\",\"2863700807\",\"2869403289\",\"2871250183\",\"2876329631\",\"2880010779\",\"2881473956\",\"2881922323\",\"2882226626\",\"2889458142\",\"2891919907\",\"289589326
+### ♞ LICHESS
+
+<a href="https://lichess.org/@/Ltharsh">
+
+<img src="https://img.shields.io/badge/LICHESS-Ltharsh-9FCB75?style=for-the-badge&logo=lichess&logoColor=white"/>
+
+</a>
+
+<a href="https://lichess.org/@/Ltharsh">
+<img src="https://lichess.org/@/Ltharsh.png" width="300" alt="Lichess profile"/>
+</a>
+
+</div>
+
+### ♟️ LIVE CHESS RATINGS
+
+<div align="center">
+
+| Time Control | Chess.com | Lichess |
+|:---|:---:|:---:|
+| Bullet | Live API | Live API |
+| Blitz | Live API | Live API |
+| Rapid | Live API | Live API |
+| Classical | Live API | Live API |
+
+</div>
+
+*Chess ratings require the automated statistics workflow below. These labels are not actual rating values.*
+
+---
+
+## 🌍 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/harshgambit">
+<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://binarybattalion.vercel.app/">
+<img src="https://img.shields.io/badge/Binary_Battalion-243B78?style=for-the-badge&logo=vercel"/>
+</a>
+
+<a href="https://www.chess.com/member/Colharshvardhan">
+<img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom"/>
+</a>
+
+<a href="https://lichess.org/@/Ltharsh">
+<img src="https://img.shields.io/badge/Lichess-9FCB75?style=for-the-badge&logo=lichess"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌌 THANKS FOR VISITING MY UNIVERSE
+
+*Stay curious. Make your move. Keep building.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=125&color=0:542B79,45:263B78,100:030712&animation=twinkling" width="100%"/>
+
+</div>
