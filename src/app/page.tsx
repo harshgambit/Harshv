@@ -1,50 +1,53 @@
 import Link from "next/link";
+import { ArrowDownRight, ArrowUpRight, Sparkles } from "lucide-react";
+
+const highlights = [
+  { label: "Focus", value: "Product & engineering" },
+  { label: "Exploring", value: "AI · Cloud · Security" },
+  { label: "Based in", value: "India · Working globally" },
+];
 
 export default function Home() {
   return (
-    <main className="h-screen flex flex-col justify-center px-6 lg:px-24 overflow-hidden relative selection:bg-[#7000ff] selection:text-white">
-      {/* Background Ambience */}
-      <div className="absolute top-1/2 right-0 -translate-y-1/2 w-[600px] h-[600px] bg-[#7000ff] opacity-10 blur-[150px] rounded-full pointer-events-none" />
-      
-      {/* Top Meta Data */}
-      <div className="flex justify-between items-center mb-12">
-        <p className="text-zinc-500 font-mono text-xs uppercase tracking-[0.3em]">
-          Indore, India
-        </p>
-        <p className="text-zinc-500 font-mono text-xs uppercase tracking-[0.3em]">
-          EST 2026
-        </p>
-      </div>
-      
-      {/* Massive Editorial Typography */}
-      <h1 className="text-[13vw] leading-[0.8] font-black uppercase tracking-tighter mix-blend-difference z-10">
-        <span className="block text-zinc-800 hover:text-white transition-colors duration-700 cursor-default">
-          CODE.
-        </span>
-        <span className="block ml-[10vw] text-[#7000ff] hover:scale-105 transition-transform duration-500 cursor-default">
-          LOGIC.
-        </span>
-        <span className="block text-right text-transparent" style={{ WebkitTextStroke: '1px rgba(255,255,255,0.2)' }}>
-          CHESS.
-        </span>
-      </h1>
-
-      {/* Bottom Info & CTA */}
-      <div className="flex flex-col md:flex-row justify-between items-end mt-12 border-t border-zinc-900 pt-8 z-20">
-        <div className="max-w-md">
-          <p className="text-zinc-400 text-lg font-light leading-relaxed">
-            Harsh Vardhan. A FIDE-rated strategist & Full Stack Engineer building high-performance digital architectures.
+    <main className="aurora-bg relative min-h-screen overflow-hidden px-5 pb-16 pt-32 sm:px-8 sm:pt-40">
+      <div className="soft-grid pointer-events-none absolute inset-0 opacity-50" />
+      <div className="pointer-events-none absolute -right-32 top-28 h-[26rem] w-[26rem] rounded-full bg-[#c9bdec]/35 blur-3xl" />
+      <div className="pointer-events-none absolute -left-32 top-[38rem] h-[22rem] w-[22rem] rounded-full bg-[#b8dfcd]/50 blur-3xl" />
+      <div className="relative mx-auto max-w-6xl">
+        <div className="mb-12 flex items-center gap-3">
+          <span className="h-px w-10 bg-[#77a995]" />
+          <p className="eyebrow">Independent builder · Founder mindset</p>
+        </div>
+        <div className="max-w-5xl">
+          <p className="mb-4 text-lg font-medium text-[#63746d] sm:text-2xl">Hello, I’m Harshvardhan.</p>
+          <h1 className="display-heading text-[17vw] font-semibold sm:text-[11vw] lg:text-[8.5rem]">
+            I build<br />
+            <span className="bg-gradient-to-r from-[#3d7968] via-[#779e91] to-[#9b8acb] bg-clip-text text-transparent">what’s next.</span>
+          </h1>
+          <p className="mt-8 max-w-2xl text-base leading-8 text-[#64716d] sm:text-xl sm:leading-9">
+            Founder and developer interested in turning ambitious ideas into useful digital products — from the web and AI to cloud infrastructure and cybersecurity.
           </p>
         </div>
-        
-        <Link href="/projects" className="mt-8 md:mt-0 flex items-center gap-4 group cursor-pointer">
-          <span className="text-sm font-bold uppercase tracking-widest text-white group-hover:text-[#7000ff] transition-colors">
-            View Case Studies
-          </span>
-          <div className="w-12 h-12 border border-white/20 rounded-full flex items-center justify-center group-hover:bg-white group-hover:text-black transition-all">
-            →
-          </div>
-        </Link>
+        <div className="mt-10 flex flex-wrap gap-3">
+          <Link href="/projects" className="inline-flex items-center gap-3 rounded-full bg-[#203d34] px-6 py-4 text-sm font-semibold text-white shadow-lg shadow-[#203d34]/10 transition hover:-translate-y-1 hover:bg-[#315e50]">
+            Explore selected work <ArrowUpRight size={16} />
+          </Link>
+          <Link href="/contact" className="inline-flex items-center gap-3 rounded-full border border-[#b7c9c0] bg-white/50 px-6 py-4 text-sm font-semibold text-[#30483f] transition hover:-translate-y-1 hover:bg-white">
+            Start a conversation <ArrowDownRight size={16} />
+          </Link>
+        </div>
+        <div className="mt-20 grid gap-3 sm:grid-cols-3">
+          {highlights.map((item) => (
+            <div key={item.label} className="glass rounded-2xl p-5">
+              <p className="eyebrow">{item.label}</p>
+              <p className="mt-3 text-base font-semibold text-[#2b4239]">{item.value}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-20 flex items-center justify-between border-t border-[#b9c9c1]/70 pt-6">
+          <p className="eyebrow flex items-center gap-2"><Sparkles size={13} /> Curiosity into capability</p>
+          <p className="text-xs text-[#8a9690]">Scroll to explore</p>
+        </div>
       </div>
     </main>
   );
