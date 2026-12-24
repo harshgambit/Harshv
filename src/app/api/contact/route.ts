@@ -45,7 +45,7 @@ export async function POST(request: Request) {
   formData.set("access_key", accessKey);
   formData.set("name", name);
   formData.set("email", email);
-  formData.set("subject", \`Portfolio enquiry: \${subject}\`);
+  formData.set("subject", `Portfolio enquiry: ${subject}`);
   formData.set("message", message);
   formData.set("from_name", "Harsh Vardhan Portfolio");
 
