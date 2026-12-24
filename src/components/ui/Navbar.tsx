@@ -1,40 +1,38 @@
 "use client";
+
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { motion } from "framer-motion";
 
 const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/skills", label: "Skills" },
-  { href: "/projects", label: "Work" },
+  { href: "/skills", label: "Toolkit" },
+  { href: "/projects", label: "Projects" },
   { href: "/chess", label: "Chess" },
   { href: "/contact", label: "Contact" },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
-
   return (
-    <nav className="fixed top-8 left-0 w-full z-50 flex justify-center mix-blend-difference">
-      <div className="flex gap-6 md:gap-10 bg-white/5 backdrop-blur-xl px-8 py-4 rounded-full border border-white/10">
-        {links.map((link) => (
-          <Link key={link.href} href={link.href} className="relative group">
-            <span className={`text-[10px] md:text-xs font-bold uppercase tracking-widest transition-colors ${
-              pathname === link.href ? "text-white" : "text-zinc-500 group-hover:text-white"
-            }`}>
-              {link.label}
-            </span>
-            {pathname === link.href && (
-              <motion.div 
-                layoutId="nav-dot" 
-                className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 bg-[#7000ff] rounded-full" 
-                transition={{ type: "spring", stiffness: 300, damping: 30 }}
-              />
-            )}
-          </Link>
-        ))}
-      </div>
-    </nav>
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-5">
+      <nav aria-label="Main navigation" className="glass mx-auto flex max-w-6xl items-center justify-between rounded-2xl px-4 py-3 sm:rounded-full sm:px-6">
+        <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Harshvardhan home">
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#203d34] text-sm font-bold text-white">H</span>
+          <span className="text-sm font-semibold tracking-tight">HARSHVARDHAN<span className="text-[#6b9c89]">.</span></span>
+        </Link>
+        <div className="ml-4 flex max-w-[68%] items-center gap-4 overflow-x-auto sm:gap-6">
+          {links.map((link) => {
+            const active = pathname === link.href;
+            return (
+              <Link key={link.href} href={link.href} aria-current={active ? "page" : undefined}
+                className={`whitespace-nowrap py-1 text-[10px] font-semibold uppercase tracking-[.13em] transition-colors sm:text-[11px] ${active ? "text-[#3d806b]" : "text-[#74817c] hover:text-[#203d34]"}`}>
+                {link.label}
+              </Link>
+            );
+          })}
+        </div>
+      </nav>
+    </header>
   );
 }
