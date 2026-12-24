@@ -14,22 +14,37 @@ export default function Contact() {
     if (status === "sending") return;
 
     const form = event.currentTarget;
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+
+    if (!accessKey) {
+      setStatus("error");
+      setFeedback("The contact form is not configured yet. Please try again later.");
+      return;
+    }
+
     const formData = new FormData(form);
-    const payload = Object.fromEntries(formData.entries());
+    formData.set("access_key", accessKey);
+    formData.set("subject", `Portfolio enquiry: ${String(formData.get("subject") ?? "").trim()}`);
+    formData.set("from_name", "Harsh Vardhan Portfolio");
 
     setStatus("sending");
     setFeedback("");
 
     try {
-      const response = await fetch("/api/contact", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(Object.fromEntries(formData.entries())),
       });
       const result = await response.json();
 
       if (!response.ok || !result.success) {
-        throw new Error(result.message || "Your message could not be sent. Please try again.");
+        throw new Error(
+          result.message || result.body?.message || "The email service rejected this enquiry. Please try again later.",
+        );
       }
 
       form.reset();
