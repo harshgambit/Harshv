@@ -13,26 +13,18 @@ export default function Contact() {
     event.preventDefault();
     if (status === "sending") return;
 
-    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
-    if (!accessKey) {
-      setStatus("error");
-      setFeedback("The contact form is not configured yet. Please try again later.");
-      return;
-    }
-
     const form = event.currentTarget;
     const formData = new FormData(form);
-    formData.set("access_key", accessKey);
-    formData.set("subject", `Portfolio enquiry: ${String(formData.get("subject") || "New message")}`);
-    formData.set("from_name", "Harsh Vardhan Portfolio");
+    const payload = Object.fromEntries(formData.entries());
 
     setStatus("sending");
     setFeedback("");
 
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
+      const response = await fetch("/api/contact", {
         method: "POST",
-        body: formData,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
       });
       const result = await response.json();
 
