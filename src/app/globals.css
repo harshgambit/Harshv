@@ -24,15 +24,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .display-heading { letter-spacing: -.075em; line-height: .94; }
 .text-editorial { line-height: .85; letter-spacing: -.04em; text-transform: uppercase; font-weight: 900; }
 .soft-grid { background-image: linear-gradient(rgba(167,139,250,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(167,139,250,.055) 1px, transparent 1px); background-size: 42px 42px; }
-
-/* Recolor the existing page components without removing their content. */
-[class*="text-[#"] { color: #d4d4d8 !important; }
-[class*="text-[#477c69]"], [class*="text-[#3d806b]"], [class*="text-[#6f9c8b]"], [class*="text-[#4b806e]"], [class*="text-[#5b8e7b]"], [class*="text-[#a78bfa]"] { color: #a78bfa !important; }
-[class*="bg-white"] { background-color: rgba(18,18,22,.88) !important; }
-[class*="bg-[#203d34]"] { background-color: #7000ff !important; }
-[class*="border-white"], [class*="border-[#"] { border-color: rgba(167,139,250,.20) !important; }
-[class*="from-[#"] { --tw-gradient-from: rgba(112,0,255,.20) var(--tw-gradient-from-position) !important; --tw-gradient-to: rgba(18,18,22,.92) var(--tw-gradient-to-position) !important; }
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
