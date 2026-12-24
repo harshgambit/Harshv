@@ -1,22 +1,17 @@
-import type { Metadata } from "next";
 import "@/app/globals.css";
 import Navbar from "@/components/ui/Navbar";
+import Cursor from "@/components/ui/Cursor";
 
-export const metadata: Metadata = {
-  title: "Harshvardhan Verma — Founder & Developer",
-  description: "The portfolio of Harshvardhan Verma: building digital products across web, AI, cloud and technology.",
-  metadataBase: new URL("https://harshvardhan-verma.vercel.app"),
-  openGraph: {
-    title: "Harshvardhan Verma — Founder & Developer",
-    description: "Ideas, products and technology — built with intent.",
-    type: "website",
-  },
+export const metadata = {
+  title: "Harshvardhan Verma | Creative Engineer",
+  description: "Portfolio of Harshvardhan Verma - Full Stack Developer & Chess Strategist",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="antialiased">
+      <body className="bg-[#050505] text-white antialiased overflow-x-hidden">
+        <Cursor />
         <Navbar />
         {children}
       </body>
