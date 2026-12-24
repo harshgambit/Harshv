@@ -9,10 +9,10 @@ export default function Home() {
       {/* Top Meta Data */}
       <div className="flex justify-between items-center mb-12">
         <p className="text-zinc-500 font-mono text-xs uppercase tracking-[0.3em]">
-          India
+          Indore, India
         </p>
         <p className="text-zinc-500 font-mono text-xs uppercase tracking-[0.3em]">
-          FOUNDER · FULL-STACK DEVELOPER
+          EST 2026
         </p>
       </div>
       
@@ -31,9 +31,9 @@ export default function Home() {
 
       {/* Bottom Info & CTA */}
       <div className="flex flex-col md:flex-row justify-between items-end mt-12 border-t border-zinc-900 pt-8 z-20">
-        <div className="max-w-xl">
+        <div className="max-w-md">
           <p className="text-zinc-400 text-lg font-light leading-relaxed">
-            I’m Harsh Vardhan — a founder and full-stack developer with a FIDE-rated chess background. I build thoughtful digital products, scalable web experiences, and technology that solves real problems.
+            Harsh Vardhan. A FIDE-rated strategist & Full Stack Engineer building high-performance digital architectures.
           </p>
         </div>
         
