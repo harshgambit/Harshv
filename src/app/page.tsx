@@ -35,9 +35,6 @@ export default function Home() {
           <p className="text-zinc-400 text-lg font-light leading-relaxed">
             I’m Harsh Vardhan — a founder and full-stack developer with a FIDE-rated chess background. I build thoughtful digital products, scalable web experiences, and technology that solves real problems.
           </p>
-          <p className="mt-3 text-zinc-500 text-sm leading-relaxed">
-            Currently building Binary Battalion and RankBridge AI, exploring the intersection of web development, AI, and cloud technology.
-          </p>
         </div>
         
         <Link href="/projects" className="mt-8 md:mt-0 flex items-center gap-4 group cursor-pointer">
