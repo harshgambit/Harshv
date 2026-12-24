@@ -12,7 +12,7 @@ export default function Home() {
           India
         </p>
         <p className="text-zinc-500 font-mono text-xs uppercase tracking-[0.3em]">
-          FOUNDER · DEVELOPER
+          FOUNDER · FULL-STACK DEVELOPER
         </p>
       </div>
       
@@ -33,10 +33,10 @@ export default function Home() {
       <div className="flex flex-col md:flex-row justify-between items-end mt-12 border-t border-zinc-900 pt-8 z-20">
         <div className="max-w-xl">
           <p className="text-zinc-400 text-lg font-light leading-relaxed">
-            I’m Harsh Vardhan — a founder, full-stack developer, and FIDE-rated chess strategist building thoughtful digital products and high-performance web experiences.
+            I’m Harsh Vardhan — a founder and full-stack developer with a FIDE-rated chess background. I build thoughtful digital products, scalable web experiences, and technology that solves real problems.
           </p>
           <p className="mt-3 text-zinc-500 text-sm leading-relaxed">
-            Currently building Binary Battalion and RankBridge AI, while working across web development, AI, and cloud technologies.
+            Currently building Binary Battalion and RankBridge AI, exploring the intersection of web development, AI, and cloud technology.
           </p>
         </div>
         
