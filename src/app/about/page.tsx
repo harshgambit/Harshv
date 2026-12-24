@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Compass, Lightbulb, Target } from "lucide-react";
 
 const principles = [
@@ -10,10 +10,11 @@ const principles = [
 ];
 
 export default function About() {
+  const reduceMotion = useReducedMotion() ?? true;
   return (
     <main className="aurora-bg min-h-screen px-5 pb-24 pt-36 sm:px-8 sm:pt-44">
       <div className="mx-auto max-w-6xl">
-        <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .6 }}>
+        <motion.div initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduceMotion ? 0 : .6 }}>
           <p className="eyebrow mb-6">A little about me</p>
           <h1 className="display-heading max-w-4xl text-6xl font-semibold sm:text-8xl">Curious by nature.<br /><span className="text-[#6f9c8b]">Builder by choice.</span></h1>
         </motion.div>
@@ -27,7 +28,7 @@ export default function About() {
           <div className="glass rounded-3xl p-6 sm:p-8">
             <p className="eyebrow mb-7">How I approach work</p>
             <div className="space-y-7">
-              {principles.map((item, i) => (
+              {principles.map((item) => (
                 <div key={item.title} className="flex gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#e3eee8] text-[#4b806e]">{item.icon}</div>
                   <div><h2 className="font-semibold text-[#263f35]">{item.title}</h2><p className="mt-1 text-sm leading-6 text-[#75817b]">{item.text}</p></div>
