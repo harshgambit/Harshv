@@ -16,22 +16,22 @@ export default function About() {
       <div className="mx-auto max-w-6xl">
         <motion.div initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduceMotion ? 0 : .6 }}>
           <p className="eyebrow mb-6">A little about me</p>
-          <h1 className="display-heading max-w-4xl text-6xl font-semibold sm:text-8xl">Curious by nature.<br /><span className="text-[#6f9c8b]">Builder by choice.</span></h1>
+          <h1 className="display-heading max-w-4xl text-6xl font-semibold sm:text-8xl">Curious by nature.<br /><span className="text-[#a78bfa]">Builder by choice.</span></h1>
         </motion.div>
         <div className="mt-14 grid gap-12 lg:grid-cols-[1.15fr_.85fr]">
-          <div className="space-y-6 text-lg leading-9 text-[#62716b]">
-            <p>I’m <strong className="font-semibold text-[#203d34]">Harshvardhan Verma</strong> — a founder-minded developer drawn to technology, entrepreneurship and solving practical problems.</p>
+          <div className="space-y-6 text-lg leading-9 text-[#c4c4cc]">
+            <p>I’m <strong className="font-semibold text-[#7000ff]">Harshvardhan Verma</strong> — a founder-minded developer drawn to technology, entrepreneurship and solving practical problems.</p>
             <p>My interests span web development, backend systems, AI-powered tools, cloud platforms and cybersecurity. I enjoy connecting these disciplines to shape products that are useful, thoughtful and built to grow.</p>
             <p>Outside the build cycle, chess keeps me curious about strategy, pattern recognition and thinking several moves ahead.</p>
-            <a href="https://github.com/harshgambit" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[#477c69] hover:text-[#203d34]">Explore my GitHub <ArrowUpRight size={16} /></a>
+            <a href="https://github.com/harshgambit" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[#a78bfa] hover:text-[#7000ff]">Explore my GitHub <ArrowUpRight size={16} /></a>
           </div>
           <div className="glass rounded-3xl p-6 sm:p-8">
             <p className="eyebrow mb-7">How I approach work</p>
             <div className="space-y-7">
               {principles.map((item) => (
                 <div key={item.title} className="flex gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#e3eee8] text-[#4b806e]">{item.icon}</div>
-                  <div><h2 className="font-semibold text-[#263f35]">{item.title}</h2><p className="mt-1 text-sm leading-6 text-[#75817b]">{item.text}</p></div>
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#211832] text-[#a78bfa]">{item.icon}</div>
+                  <div><h2 className="font-semibold text-[#f4f4f5]">{item.title}</h2><p className="mt-1 text-sm leading-6 text-[#a1a1aa]">{item.text}</p></div>
                 </div>
               ))}
             </div>
