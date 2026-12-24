@@ -1,44 +1,43 @@
 "use client";
-import { motion } from "framer-motion";
+
+import { motion, useReducedMotion } from "framer-motion";
+import { ArrowUpRight, Compass, Lightbulb, Target } from "lucide-react";
+
+const principles = [
+  { icon: <Compass size={19} />, title: "Think in systems", text: "Understand the bigger picture before choosing the tools or writing the first line." },
+  { icon: <Lightbulb size={19} />, title: "Learn by building", text: "Turn research and experimentation into working prototypes and useful products." },
+  { icon: <Target size={19} />, title: "Build with intent", text: "Prioritise clarity, reliability, performance and real-world usefulness." },
+];
 
 export default function About() {
+  const reduceMotion = useReducedMotion() ?? true;
   return (
-    <main className="min-h-screen pt-40 pb-20 px-6 lg:px-24">
-      <motion.div 
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="max-w-6xl"
-      >
-        <h1 className="text-[10vw] font-black uppercase leading-none mb-12">The Player.</h1>
-        
-        <div className="grid md:grid-cols-2 gap-20 items-start">
-          <div className="space-y-8 text-xl text-zinc-400 font-light leading-relaxed">
-            <p>
-              I am <span className="text-white">Harsh Vardhan</span>, a CS Engineer specializing in high-performance web systems. 
-              My journey started with a Polytechnic Diploma, giving me a deep technical foundation, which I am now scaling through a B.Tech degree.
-            </p>
-            <p>
-              I believe in Positional Coding —structuring every line of code with the same strategic foresight used in tournament chess.
-            </p>
+    <main className="aurora-bg min-h-screen px-5 pb-24 pt-36 sm:px-8 sm:pt-44">
+      <div className="mx-auto max-w-6xl">
+        <motion.div initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduceMotion ? 0 : .6 }}>
+          <p className="eyebrow mb-6">A little about me</p>
+          <h1 className="display-heading max-w-4xl text-6xl font-semibold sm:text-8xl">Curious by nature.<br /><span className="text-[#6f9c8b]">Builder by choice.</span></h1>
+        </motion.div>
+        <div className="mt-14 grid gap-12 lg:grid-cols-[1.15fr_.85fr]">
+          <div className="space-y-6 text-lg leading-9 text-[#62716b]">
+            <p>I’m <strong className="font-semibold text-[#203d34]">Harshvardhan Verma</strong> — a founder-minded developer drawn to technology, entrepreneurship and solving practical problems.</p>
+            <p>My interests span web development, backend systems, AI-powered tools, cloud platforms and cybersecurity. I enjoy connecting these disciplines to shape products that are useful, thoughtful and built to grow.</p>
+            <p>Outside the build cycle, chess keeps me curious about strategy, pattern recognition and thinking several moves ahead.</p>
+            <a href="https://github.com/harshgambit" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[#477c69] hover:text-[#203d34]">Explore my GitHub <ArrowUpRight size={16} /></a>
           </div>
-
-          <div className="space-y-12">
-            <div>
-              <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-[#7000ff] mb-6">Education</h3>
-              <ul className="space-y-8">
-                <li>
-                  <p className="text-2xl font-bold italic">B.Tech in CSE</p>
-                  <p className="text-zinc-500">Sri Aurobindo Institute of Technology • 7.1 CGPA</p>
-                </li>
-                <li>
-                  <p className="text-2xl font-bold italic">Polytechnic Diploma</p>
-                  <p className="text-zinc-500">Shri Vaishnav Polytechnic College • 7.7 SGPA</p>
-                </li>
-              </ul>
+          <div className="glass rounded-3xl p-6 sm:p-8">
+            <p className="eyebrow mb-7">How I approach work</p>
+            <div className="space-y-7">
+              {principles.map((item) => (
+                <div key={item.title} className="flex gap-4">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#e3eee8] text-[#4b806e]">{item.icon}</div>
+                  <div><h2 className="font-semibold text-[#263f35]">{item.title}</h2><p className="mt-1 text-sm leading-6 text-[#75817b]">{item.text}</p></div>
+                </div>
+              ))}
             </div>
           </div>
         </div>
-      </motion.div>
+      </div>
     </main>
   );
 }

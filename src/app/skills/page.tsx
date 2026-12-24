@@ -1,55 +1,37 @@
 "use client";
-import { motion } from "framer-motion";
-import { 
-  SiC, SiCplusplus, SiJavascript, SiPython, SiReact, SiNodedotjs, 
-  SiExpress, SiMongodb, SiPostgresql, SiGit, SiGithub, SiNumpy 
-} from "react-icons/si";
 
-const skills = [
-  { name: "C", icon: <SiC />, level: 80 },
-  { name: "C++", icon: <SiCplusplus />, level: 85 },
-  { name: "JavaScript", icon: <SiJavascript />, level: 90 },
-  { name: "Python", icon: <SiPython />, level: 85 },
-  { name: "React.js", icon: <SiReact />, level: 95 },
-  { name: "Node.js", icon: <SiNodedotjs />, level: 88 },
-  { name: "Express", icon: <SiExpress />, level: 80 },
-  { name: "MongoDB", icon: <SiMongodb />, level: 82 },
-  { name: "SQL", icon: <SiPostgresql />, level: 75 },
-  { name: "Git", icon: <SiGit />, level: 90 },
-  { name: "NumPy", icon: <SiNumpy />, level: 70 },
+import { motion, useReducedMotion } from "framer-motion";
+import { Braces, Cloud, Code2, Database, LockKeyhole, Sparkles, Workflow } from "lucide-react";
+
+const groups = [
+  { icon: <Code2 />, title: "Frontend", items: ["HTML & CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"] },
+  { icon: <Braces />, title: "Backend & programming", items: ["Node.js", "Express", "Python", "REST APIs"] },
+  { icon: <Database />, title: "Data", items: ["PostgreSQL", "MongoDB", "SQL fundamentals"] },
+  { icon: <Cloud />, title: "Cloud & delivery", items: ["Vercel", "Git & GitHub", "Deployment workflows", "Linux fundamentals"] },
+  { icon: <Sparkles />, title: "AI & automation", items: ["AI product concepts", "API integrations", "Workflow automation"] },
+  { icon: <LockKeyhole />, title: "Security", items: ["Web security fundamentals", "Secure development practices"] },
 ];
 
 export default function Skills() {
+  const reduceMotion = useReducedMotion() ?? true;
   return (
-    <main className="min-h-screen pt-40 px-6 lg:px-24">
-      <h1 className="text-[12vw] text-editorial mb-20">Toolkit</h1>
-      
-      <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
-        {skills.map((skill, i) => (
-          <motion.div
-            key={skill.name}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: i * 0.1 }}
-            whileHover={{ scale: 1.1, rotate: 2 }}
-            className="group relative aspect-square bg-zinc-900/50 border border-zinc-800 rounded-2xl flex flex-col items-center justify-center transition-all hover:border-primary/50"
-          >
-            <div className="text-5xl mb-4 text-zinc-500 group-hover:text-primary transition-colors">
-              {skill.icon}
-            </div>
-            <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-600 group-hover:text-white transition-colors">
-              {skill.name}
-            </span>
-            {/* Subtle Proficiency Bar */}
-            <div className="absolute bottom-4 left-4 right-4 h-[2px] bg-zinc-800">
-               <motion.div 
-                 initial={{ width: 0 }} 
-                 whileInView={{ width: `${skill.level}%` }} 
-                 className="h-full bg-primary" 
-               />
-            </div>
-          </motion.div>
-        ))}
+    <main className="aurora-bg min-h-screen px-5 pb-24 pt-36 sm:px-8 sm:pt-44">
+      <div className="mx-auto max-w-6xl">
+        <p className="eyebrow mb-6">Tools, technologies & interests</p>
+        <h1 className="display-heading text-6xl font-semibold sm:text-8xl">The <span className="text-[#6f9c8b]">toolkit.</span></h1>
+        <p className="mt-7 max-w-2xl text-base leading-8 text-[#74817b]">A growing set of technologies I work with, explore and use while building digital products. This is a snapshot of focus areas, not a proficiency ranking.</p>
+        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {groups.map((group, index) => (
+            <motion.section key={group.title} initial={reduceMotion ? false : { opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: reduceMotion ? 0 : .45, delay: reduceMotion ? 0 : index * .06 }} className="glass rounded-3xl p-6">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#e3eee8] text-[#4b806e]">{group.icon}</div>
+              <h2 className="mt-5 text-lg font-semibold text-[#2c453a]">{group.title}</h2>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {group.items.map((item) => <span key={item} className="rounded-full border border-[#dce7e0] bg-white/60 px-3 py-2 text-xs font-medium text-[#62756b]">{item}</span>)}
+              </div>
+            </motion.section>
+          ))}
+        </div>
+        <p className="mt-8 flex items-center gap-2 text-xs text-[#87928c]"><Workflow size={14} /> Always learning, testing and refining.</p>
       </div>
     </main>
   );

@@ -1,160 +1,77 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:030712,35:101B3D,70:263B78,100:542B79&text=HARSHVARDHAN&fontColor=EAF2FF&fontSize=48&fontAlignY=36&desc=DEVELOPER%20%E2%80%A2%20FOUNDER%20%E2%80%A2%20CHESS%20PLAYER&descAlignY=58&descSize=15&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:183D32,45:75A994,100:C9BCEB&text=HARSHVARDHAN&fontColor=F8FBF9&fontSize=48&fontAlignY=38&desc=FOUNDER%20%E2%80%A2%20DEVELOPER%20%E2%80%A2%20CHESS%20PLAYER&descAlignY=60&descSize=14" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9CC7FF&center=true&vCenter=true&width=700&lines=Building+ideas+into+technology.;Exploring+Web%2C+Cloud%2C+Cybersecurity+%26+AI.;Thinking+in+systems.+Playing+in+64+squares.;Building+Binary+Battalion." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=5B8E7B&center=true&vCenter=true&width=700&lines=Turning+ideas+into+digital+products.;Exploring+Web%2C+AI%2C+Cloud+%26+Cybersecurity.;Thinking+in+systems.+Playing+in+64+squares." />
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=harshgambit&style=for-the-badge&color=354C91&label=PROFILE+VISITORS"/>
-<a href="https://github.com/harshgambit?tab=followers">
-<img src="https://img.shields.io/github/followers/harshgambit?style=for-the-badge&color=354C91&labelColor=030712"/>
-</a>
+<a href="https://harshvardhan-verma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-477C69?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/harshgambit?tab=followers"><img src="https://img.shields.io/github/followers/harshgambit?style=for-the-badge&color=6B9C89&labelColor=203D34" /></a>
+<img src="https://komarev.com/ghpvc/?username=harshgambit&style=for-the-badge&color=6B9C89&label=PROFILE+VISITORS" />
 </p>
 
 </div>
 
 ---
 
-## 🌌 ABOUT ME
+## About
 
-Hey, I'm **Harshvardhan** — a founder-minded developer exploring technology, product development and innovation.
+I'm **Harshvardhan Verma** — a founder-minded developer interested in technology, product development and entrepreneurship.
 
-- 🚀 Building [Binary Battalion](https://binarybattalion.vercel.app/)
-- 💻 Exploring Web Development, Cloud, Cybersecurity and AI.
-- ♟️ Chess player on Chess.com and Lichess.
-- 🌍 Interested in technology, business and entrepreneurship.
-- 🔭 Always learning and building something new.
+- Building and exploring products across web development, AI, cloud and cybersecurity.
+- Interested in turning practical problems into useful digital experiences.
+- Chess player on Chess.com and Lichess.
+- Always learning, experimenting and building.
 
-> Think beyond the horizon. Build one move at a time.
-
----
-
-## 🪐 MY TECHNOLOGY UNIVERSE
+## Technology
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,flutter,git,github,linux,vercel&theme=dark&perline=7"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,flutter,postgres,mongodb,git,github,linux,vercel&theme=light&perline=8" />
 </p>
 
----
+## Selected projects
 
-## 🚀 MY PROJECTS
+| Project | What it is | Link |
+|:--|:--|:--|
+| **Binary Battalion** | Technology venture spanning web development, cloud and cybersecurity. | [Website](https://binarybattalion.vercel.app/) |
+| **RankBridge AI** | Project exploring website discoverability across search engines and AI answer platforms. | [GitHub](https://github.com/harshgambit/rankbridge-ai) |
+| **Metal India** | Business website and digital presence. | [Website](https://metal-india.com/) |
+| **Astha Narwariya** | Artist portfolio with a visual-first presentation. | [Website](https://asthanarwariya.vercel.app/) |
+
+## GitHub
 
 <div align="center">
 
-<a href="https://github.com/harshgambit/Harshgambit">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Harshgambit&theme=tokyonight&hide_border=true&bg_color=050816"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshgambit&show_icons=true&hide_title=true&theme=default&hide_border=true&bg_color=F6F8F7&title_color=477C69&icon_color=6B9C89&text_color=53645C" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshgambit&layout=compact&theme=default&hide_border=true&bg_color=F6F8F7&title_color=477C69&text_color=53645C" />
 
-<a href="https://github.com/harshgambit/Metal">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Metal&theme=tokyonight&hide_border=true&bg_color=050816"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=harshgambit&theme=default&hide_border=true&background=F6F8F7&ring=6B9C89&fire=9B8ACB&currStreakLabel=477C69" />
 
 </div>
 
----
-
-## 📡 GITHUB ANALYTICS
+## Chess
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=harshgambit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF&icon_color=9CC7FF"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshgambit&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF"/>
-
-<img src="https://streak-stats.demolab.com?user=harshgambit&theme=tokyonight&hide_border=true&background=050816&ring=9CC7FF&fire=9CC7FF"/>
-
-</div>
-
----
-
-## 🧊 3D CONTRIBUTION GALAXY
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
-
-</div>
-
----
-
-# ♟️ CHESS COMMAND CENTER
-
-<div align="center">
-
-### ♔ CHESS.COM
 
 <a href="https://www.chess.com/member/Colharshvardhan">
-
-<img src="https://img.shields.io/badge/CHESS.COM-Colharshvardhan-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/Chess.com-Colharshvardhan-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" />
 </a>
-
-<a href="https://www.chess.com/member/Colharshvardhan">
-<img src="https://www.chess.com/emboard?id=Colharshvardhan" width="300" alt="Chess.com profile"/>
-</a>
-
-### ♞ LICHESS
-
 <a href="https://lichess.org/@/Ltharsh">
-
-<img src="https://img.shields.io/badge/LICHESS-Ltharsh-9FCB75?style=for-the-badge&logo=lichess&logoColor=white"/>
-
-</a>
-
-<a href="https://lichess.org/@/Ltharsh">
-<img src="https://lichess.org/@/Ltharsh.png" width="300" alt="Lichess profile"/>
+<img src="https://img.shields.io/badge/Lichess-Ltharsh-6B9C89?style=for-the-badge&logo=lichess&logoColor=white" />
 </a>
 
 </div>
 
-### ♟️ LIVE CHESS RATINGS
+## Connect
 
 <div align="center">
 
-| Time Control | Chess.com | Lichess |
-|:---|:---:|:---:|
-| Bullet | Live API | Live API |
-| Blitz | Live API | Live API |
-| Rapid | Live API | Live API |
-| Classical | Live API | Live API |
+<a href="https://github.com/harshgambit">GitHub</a> ·
+<a href="https://harshvardhan-verma.vercel.app/">Portfolio</a> ·
+<a href="https://binarybattalion.vercel.app/">Binary Battalion</a>
 
-</div>
+<br/><br/>
 
-*Chess ratings require the automated statistics workflow below. These labels are not actual rating values.*
-
----
-
-## 🌍 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/harshgambit">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://binarybattalion.vercel.app/">
-<img src="https://img.shields.io/badge/Binary_Battalion-243B78?style=for-the-badge&logo=vercel"/>
-</a>
-
-<a href="https://www.chess.com/member/Colharshvardhan">
-<img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom"/>
-</a>
-
-<a href="https://lichess.org/@/Ltharsh">
-<img src="https://img.shields.io/badge/Lichess-9FCB75?style=for-the-badge&logo=lichess"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 🌌 THANKS FOR VISITING MY UNIVERSE
-
-*Stay curious. Make your move. Keep building.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=125&color=0:542B79,45:263B78,100:030712&animation=twinkling" width="100%"/>
+*Stay curious. Build with intent. Keep moving forward.*
 
 </div>
