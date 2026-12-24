@@ -31,7 +31,7 @@ export async function POST(request: Request) {
 
   if (
     name.length < 2 || name.length > 100 ||
-    !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email) || email.length > 254 ||
+    !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 ||
     subject.length < 3 || subject.length > 150 ||
     message.length < 10 || message.length > 5000
   ) {
@@ -45,7 +45,7 @@ export async function POST(request: Request) {
   formData.set("access_key", accessKey);
   formData.set("name", name);
   formData.set("email", email);
-  formData.set("subject", `Portfolio enquiry: ${subject}`);
+  formData.set("subject", \`Portfolio enquiry: \${subject}\`);
   formData.set("message", message);
   formData.set("from_name", "Harsh Vardhan Portfolio");
 
