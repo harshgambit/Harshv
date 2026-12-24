@@ -20,7 +20,7 @@ export default function Navbar() {
     <header className="fixed top-4 z-50 w-full px-3 sm:top-8 sm:px-4">
       <nav
         aria-label="Main navigation"
-        className="mx-auto flex w-fit max-w-full justify-start overflow-x-auto rounded-full border border-white/10 bg-white/5 px-5 py-3 shadow-xl shadow-black/10 backdrop-blur-xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-8 sm:py-4"
+        className="mx-auto flex w-max max-w-[calc(100vw-1.5rem)] touch-pan-x items-center justify-start overflow-x-auto overscroll-x-contain rounded-full border border-white/10 bg-white/5 px-5 py-3 shadow-xl shadow-black/10 backdrop-blur-xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:max-w-[calc(100vw-2rem)] sm:px-8 sm:py-4"
       >
         <div className="flex shrink-0 items-center gap-5 sm:gap-8 md:gap-10">
           {links.map((link) => {
