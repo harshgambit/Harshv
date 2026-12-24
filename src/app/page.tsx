@@ -1,52 +1,46 @@
 import Link from "next/link";
-import { ArrowDownRight, ArrowUpRight, Sparkles } from "lucide-react";
-
-const highlights = [
-  { label: "Focus", value: "Product & engineering" },
-  { label: "Exploring", value: "AI · Cloud · Security" },
-  { label: "Based in", value: "India · Working globally" },
-];
 
 export default function Home() {
   return (
-    <main className="aurora-bg relative min-h-screen overflow-hidden px-5 pb-16 pt-32 sm:px-8 sm:pt-40">
-      <div className="soft-grid pointer-events-none absolute inset-0 opacity-50" />
-      <div className="pointer-events-none absolute -right-32 top-28 h-[26rem] w-[26rem] rounded-full bg-[#c9bdec]/35 blur-3xl" />
-      <div className="pointer-events-none absolute -left-32 top-[38rem] h-[22rem] w-[22rem] rounded-full bg-[#b8dfcd]/50 blur-3xl" />
-      <div className="relative mx-auto max-w-6xl">
-        <div className="mb-12 flex items-center gap-3">
-          <span className="h-px w-10 bg-[#77a995]" />
-          <p className="eyebrow">Independent builder · Founder mindset</p>
+    <main className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-[#050505] px-6 pb-16 pt-32 lg:px-24">
+      <div className="pointer-events-none absolute right-0 top-1/2 h-[38rem] w-[38rem] -translate-y-1/2 rounded-full bg-[#7000ff] opacity-[.13] blur-[150px]" />
+      <div className="relative z-10 mx-auto w-full max-w-7xl">
+        <div className="mb-12 flex items-center justify-between">
+          <p className="font-mono text-[10px] uppercase tracking-[.3em] text-zinc-500 sm:text-xs">India · Available globally</p>
+          <p className="font-mono text-[10px] uppercase tracking-[.3em] text-zinc-500 sm:text-xs">Founder · Developer</p>
         </div>
-        <div className="max-w-5xl">
-          <p className="mb-4 text-lg font-medium text-[#63746d] sm:text-2xl">Hello, I’m Harshvardhan.</p>
-          <h1 className="display-heading text-[17vw] font-semibold sm:text-[11vw] lg:text-[8.5rem]">
-            I build<br />
-            <span className="bg-gradient-to-r from-[#3d7968] via-[#779e91] to-[#9b8acb] bg-clip-text text-transparent">what’s next.</span>
-          </h1>
-          <p className="mt-8 max-w-2xl text-base leading-8 text-[#64716d] sm:text-xl sm:leading-9">
-            Founder and developer interested in turning ambitious ideas into useful digital products — from the web and AI to cloud infrastructure and cybersecurity.
-          </p>
+        <h1 className="text-editorial relative z-10 text-[17vw] sm:text-[13vw]">
+          <span className="block text-zinc-800 transition-colors duration-700 hover:text-white">CODE.</span>
+          <span className="ml-[8vw] block text-[#a78bfa] transition-transform duration-500 hover:translate-x-3">LOGIC.</span>
+          <span className="block text-right text-transparent" style={{ WebkitTextStroke: "1px rgba(255,255,255,.28)" }}>CHESS.</span>
+        </h1>
+        <div className="mt-12 flex flex-col items-start justify-between gap-8 border-t border-white/10 pt-8 md:flex-row md:items-end">
+          <div className="max-w-xl">
+            <p className="text-lg font-light leading-relaxed text-zinc-400 sm:text-xl">
+              Harshvardhan Verma — founder and developer building practical digital products across web, AI, cloud and cybersecurity.
+            </p>
+            <p className="mt-4 font-mono text-xs uppercase tracking-[.18em] text-zinc-600">Turning ideas into technology.</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link href="/projects" className="inline-flex items-center gap-4 text-sm font-bold uppercase tracking-widest text-white transition-colors hover:text-[#a78bfa]">
+              View selected work <span className="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 transition-all hover:border-[#a78bfa] hover:bg-[#7000ff]">↗</span>
+            </Link>
+            <Link href="/contact" className="inline-flex items-center rounded-full border border-white/15 px-5 py-3 text-xs font-semibold uppercase tracking-widest text-zinc-300 transition hover:border-[#a78bfa] hover:text-white">
+              Contact
+            </Link>
+          </div>
         </div>
-        <div className="mt-10 flex flex-wrap gap-3">
-          <Link href="/projects" className="inline-flex items-center gap-3 rounded-full bg-[#203d34] px-6 py-4 text-sm font-semibold text-white shadow-lg shadow-[#203d34]/10 transition hover:-translate-y-1 hover:bg-[#315e50]">
-            Explore selected work <ArrowUpRight size={16} />
-          </Link>
-          <Link href="/contact" className="inline-flex items-center gap-3 rounded-full border border-[#b7c9c0] bg-white/50 px-6 py-4 text-sm font-semibold text-[#30483f] transition hover:-translate-y-1 hover:bg-white">
-            Start a conversation <ArrowDownRight size={16} />
-          </Link>
-        </div>
-        <div className="mt-20 grid gap-3 sm:grid-cols-3">
-          {highlights.map((item) => (
-            <div key={item.label} className="glass rounded-2xl p-5">
-              <p className="eyebrow">{item.label}</p>
-              <p className="mt-3 text-base font-semibold text-[#2b4239]">{item.value}</p>
+        <div className="mt-14 grid gap-3 border-t border-white/10 pt-6 sm:grid-cols-3">
+          {[
+            ["FOCUS", "Product & engineering"],
+            ["EXPLORING", "AI · Cloud · Security"],
+            ["CURRENT WORK", "Binary Battalion · RankBridge AI"],
+          ].map(([label, value]) => (
+            <div key={label} className="py-2">
+              <p className="font-mono text-[10px] tracking-[.2em] text-[#a78bfa]">{label}</p>
+              <p className="mt-2 text-sm text-zinc-400">{value}</p>
             </div>
           ))}
-        </div>
-        <div className="mt-20 flex items-center justify-between border-t border-[#b9c9c1]/70 pt-6">
-          <p className="eyebrow flex items-center gap-2"><Sparkles size={13} /> Curiosity into capability</p>
-          <p className="text-xs text-[#8a9690]">Scroll to explore</p>
         </div>
       </div>
     </main>
