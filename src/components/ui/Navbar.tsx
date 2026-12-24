@@ -17,25 +17,25 @@ export default function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6 sm:pt-6">
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-5">
       <nav
         aria-label="Main navigation"
-        className="mx-auto flex w-full max-w-7xl flex-col gap-3 rounded-2xl border border-white/10 bg-[#0b0b0b]/90 px-4 py-3 shadow-2xl shadow-black/20 backdrop-blur-xl sm:flex-row sm:items-center sm:justify-between sm:rounded-full sm:px-6"
+        className="mx-auto flex w-full max-w-7xl flex-col gap-2 overflow-hidden rounded-2xl border border-white/10 bg-[#0b0b0b]/95 px-4 py-3 shadow-2xl shadow-black/20 backdrop-blur-xl lg:flex-row lg:items-center lg:justify-between lg:gap-6 lg:rounded-full lg:px-6"
       >
         <Link
           href="/"
           aria-label="Harsh Vardhan — Home"
-          className="flex items-center gap-3 self-center sm:self-auto"
+          className="flex shrink-0 items-center justify-center gap-3 self-center lg:justify-start"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#7000ff]/60 text-xs font-black tracking-tight text-white">
             HV
           </span>
-          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-200">
+          <span className="whitespace-nowrap text-xs font-semibold uppercase tracking-[0.2em] text-zinc-200">
             Harsh Vardhan
           </span>
         </Link>
 
-        <div className="flex w-full items-center justify-between gap-2 sm:w-auto sm:justify-end sm:gap-6 md:gap-8">
+        <div className="flex w-full min-w-0 items-center justify-start gap-6 overflow-x-auto overscroll-x-contain px-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:w-auto lg:justify-end lg:gap-5 xl:gap-7">
           {links.map((link) => {
             const isActive =
               link.href === "/"
@@ -47,12 +47,10 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 aria-current={isActive ? "page" : undefined}
-                className="group relative whitespace-nowrap py-2"
+                className="group relative shrink-0 py-2 outline-none focus-visible:ring-2 focus-visible:ring-[#7000ff] focus-visible:ring-offset-4 focus-visible:ring-offset-[#0b0b0b]"
               >
                 <span
-                  className={`text-[9px] font-bold uppercase tracking-[0.12em] transition-colors sm:text-[10px] md:text-xs md:tracking-[0.16em] ${
-                    isActive ? "text-white" : "text-zinc-500 group-hover:text-white"
-                  }`}
+                  className={`whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.14em] transition-colors sm:text-[11px] lg:text-[10px] xl:text-xs ${isActive ? "text-white" : "text-zinc-400 group-hover:text-white"}`}
                 >
                   {link.label}
                 </span>
