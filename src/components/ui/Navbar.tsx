@@ -20,9 +20,9 @@ export default function Navbar() {
     <header className="fixed top-4 z-50 w-full px-3 sm:top-8 sm:px-4">
       <nav
         aria-label="Main navigation"
-        className="mx-auto flex w-max max-w-[calc(100vw-1.5rem)] touch-pan-x items-center justify-start overflow-x-auto overscroll-x-contain rounded-full border border-white/10 bg-white/5 px-5 py-3 shadow-xl shadow-black/10 backdrop-blur-xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:max-w-[calc(100vw-2rem)] sm:px-8 sm:py-4"
+        className="mx-auto flex w-fit max-w-full items-center justify-center overflow-visible rounded-full border border-white/10 bg-white/5 px-3 py-3 shadow-xl shadow-black/10 backdrop-blur-xl sm:px-8 sm:py-4"
       >
-        <div className="flex shrink-0 items-center gap-5 sm:gap-8 md:gap-10">
+        <div className="flex w-full items-center justify-center gap-2 sm:w-auto sm:gap-8 md:gap-10">
           {links.map((link) => {
             const isActive =
               link.href === "/"
@@ -37,7 +37,7 @@ export default function Navbar() {
                 className="group relative shrink-0 py-1 outline-none focus-visible:ring-2 focus-visible:ring-[#7000ff] focus-visible:ring-offset-4 focus-visible:ring-offset-black"
               >
                 <span
-                  className={`whitespace-nowrap text-[9px] font-bold uppercase tracking-[0.14em] transition-colors sm:text-xs sm:tracking-widest ${
+                  className={`whitespace-nowrap text-[8px] font-bold uppercase tracking-[0.08em] transition-colors sm:text-xs sm:tracking-widest ${
                     isActive ? "text-white" : "text-zinc-500 group-hover:text-white"
                   }`}
                 >
